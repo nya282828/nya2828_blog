@@ -1,0 +1,24 @@
+---
+title: "タイトル"
+description: "ディスクリプション"
+pubDate: "2027/01/01"
+# updatedDate: "YYYY/MM/DD"
+# heroImage: "../../assets/blog/202701bestbuy/kv.jpg"
+# heroAlt: "メイン画像の代替テキスト"
+tags: []
+draft: true
+---
+import Rail from '../../components/Rail.astro';
+import ImgGrid from '../../components/ImgGrid.astro';
+import Media from '../../components/Media.astro';
+import { getPostImages } from '../../utils/assetImages';
+export const images = getPostImages('202701bestbuy');
+
+{/* 画像: ![代替テキスト](../../assets/blog/202701bestbuy/xxx.jpg "キャプション") */}
+{/* 広め: <Rail size="m">...</Rail> */}
+{/* グリッド: <Rail size="m"><ImgGrid><Media src={images['xxx.jpg']} alt="" caption=""/></ImgGrid></Rail> */}
+
+導入文
+
+## 見出し
+本文
